@@ -2,10 +2,10 @@
 
 ## Student and Project Information
 
-- Student name:
-- GitHub username:
-- Project title:
-- Application purpose:
+- Student name: Ellis Saravija
+- GitHub username: EllisS789
+- Project title: TCG Portfolio Tracker
+- Application purpose: Tracks card values by querying public APIs and inputting values into a .csv file
 
 ## How to Run the Application
 
